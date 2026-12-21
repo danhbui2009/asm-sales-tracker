@@ -2,7 +2,8 @@
 
 ASM Sales Tracker is a local sales operations portfolio demo for recording sales, assigning monthly VND targets, and reviewing performance across an Area Sales Manager (ASM), unit managers, and sales agents. It retains the original CS50 Final Project lineage and attribution.
 
-**Author:** Bui Huu Danh  
+**Author:** Bui Huu Danh
+
 **Original course:** CS50 Final Project
 
 ## Architecture
